@@ -1,4 +1,4 @@
-# freegame
+# Browser Game Experiment
 
 Early-stage browser game experiment by **Siddharth Maurya**, built with React, Vite, TypeScript, and Tailwind CSS.
 
